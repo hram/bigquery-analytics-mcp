@@ -1,0 +1,15 @@
+{
+  "name": "bigquery-analytics-mcp",
+  "version": "0.1.0",
+  "description": "Read-only BigQuery MCP for Google Cloud Shell with an onboarding guide",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "bigquery-analytics-mcp": "./src/mcp.js" },
+  "scripts": { "start": "node src/mcp.js", "test": "node --test" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.0.0"
+  },
+  "license": "UNLICENSED",
+  "repository": "github:hram/bigquery-analytics-mcp"
+}
