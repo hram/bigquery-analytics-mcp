@@ -1,5 +1,7 @@
 # BigQuery Analytics MCP
 
+[Документация на русском](README.ru.md)
+
 A stdio MCP server for querying BigQuery, including Firebase Analytics / GA4 event exports, and guiding teammates through setup. It runs `bq` in Google Cloud Shell under the Google account configured for the OS user that runs the server.
 
 ## Setup
